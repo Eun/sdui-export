@@ -1,0 +1,14 @@
+[tools]
+go = "1.22"
+
+[tasks.build]
+description = "Build the sdui-export binary"
+run = "go build -o sdui-export ."
+
+[tasks.test]
+description = "Run all tests"
+run = "go test -v -count=1 ./..."
+
+[tasks.clean]
+description = "Remove build artifacts"
+run = "rm -f sdui-export"
